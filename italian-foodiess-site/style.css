@@ -1,138 +1,156 @@
-/* Page style */
-body {
-    background-color: #fff8f0;
-    font-family: Arial, sans-serif;
-    margin: 0;
+/* file.css */
+
+:root{
+  --red:#c0392b;
+  --gold:#d4a017;
+  --dark:#1a1a1a;
+  --cream:#fdf6ec;
 }
 
-/* Headings */
-h1 {
-    color: #6b2c2c;
-    transition: 0.3s;
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
 }
 
-h2 {
-    color: #6b2c2c;
-    transition: 0.3s;
+body{
+  font-family:Arial,sans-serif;
+  background:var(--cream);
+  color:#333;
 }
 
-/* 🔥 Hover effect on headings */
-h1:hover, h2:hover {
-    color: #8b3a3a;
-    letter-spacing: 2px;
+/* Navbar */
+.navbar{
+  background:var(--dark) !important;
+  padding:15px 0;
 }
 
-/* Tagline */
-.tagline {
-    color: #444;
+.navbar-brand{
+  color:var(--gold) !important;
+  font-size:28px;
+  font-weight:bold;
 }
 
-/* Paragraph */
-p {
-    color: #333;
-    font-size: 16px;
+.nav-link{
+  color:#fff !important;
+  margin-left:12px;
+  transition:0.3s;
 }
 
-/* Center spacing */
-center {
-    padding: 20px;
+.nav-link:hover{
+  color:var(--gold) !important;
 }
 
-/* 🔥 Image styling + hover */
-img {
-    border-radius: 10px;
-    margin: 10px;
-    transition: 0.3s;
-    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+/* Hero Section */
+#home{
+  min-height:100vh;
+  background:url("https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1400") center/cover no-repeat;
+  display:flex;
+  align-items:center;
 }
 
-img:hover {
-    transform: scale(1.1);
-    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+.overlay{
+  width:100%;
+  background:rgba(0,0,0,0.65);
+  padding:120px 0;
+  color:#fff;
 }
 
-/* Table */
-table {
-    border-collapse: collapse;
-    width: 60%;
-    background: white;
-    transition: 0.3s;
+.overlay h1{
+  margin-bottom:15px;
 }
 
-/* 🔥 Table hover */
-table:hover {
-    transform: scale(1.02);
+.overlay p{
+  font-size:20px;
+  margin-bottom:25px;
 }
 
-th {
-    background-color: #6b2c2c;
-    color: white;
+/* Buttons */
+.btn-gold{
+  background:var(--gold);
+  color:#fff;
+  padding:12px 28px;
+  border:none;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:bold;
+  transition:0.3s;
 }
 
-td, th {
-    padding: 15px;
-    text-align: center;
+.btn-gold:hover{
+  background:#b8860b;
+  color:#fff;
 }
 
-/* 🔥 Row hover */
-tr:hover {
-    background-color: #f5dada;
+/* Sections */
+.section-title{
+  color:var(--red);
+  font-weight:bold;
+  margin-bottom:20px;
 }
 
-tr:nth-child(even) {
-    background-color: #f2e6e6;
+#about,
+#food,
+#reservation{
+  padding:70px 0;
 }
 
-/* Form */
-form {
-    background: white;
-    padding: 20px;
-    border-radius: 10px;
-    display: inline-block;
-    transition: 0.3s;
-    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+/* Cards */
+.card{
+  border:none;
+  border-radius:12px;
+  overflow:hidden;
+  transition:0.3s;
 }
 
-/* 🔥 Form hover */
-form:hover {
-    transform: scale(1.03);
+.card:hover{
+  transform:translateY(-8px);
 }
 
-/* Inputs */
-input, select {
-    width: 200px;
-    padding: 8px;
-    margin-top: 5px;
-    transition: 0.3s;
+.card img{
+  height:220px;
+  object-fit:cover;
 }
 
-/* 🔥 Input hover */
-input:hover, select:hover {
-    border: 1px solid #6b2c2c;
+.card-body h5{
+  color:var(--red);
+  font-weight:bold;
 }
 
-/* 🔥 Input focus */
-input:focus, select:focus {
-    outline: none;
-    border: 2px solid #8b3a3a;
+/* Reservation */
+#reservation{
+  background:#fff;
 }
 
-/* Button */
-input[type="submit"] {
-    background-color: #6b2c2c;
-    color: white;
-    border: none;
-    cursor: pointer;
+.form-control{
+  padding:12px;
+  border-radius:8px;
 }
 
-/* 🔥 Button hover */
-input[type="submit"]:hover {
-    background-color: #8b3a3a;
-    transform: scale(1.1);
+/* Contact */
+#contact{
+  background:var(--dark);
+  color:#fff;
+  padding:60px 0;
 }
 
-/* Line */
-hr {
-    width: 80%;
-    border: 1px solid #ddd;
+#contact .section-title{
+  color:#fff;
+}
+
+#contact p{
+  margin:8px 0;
+}
+
+.footer a{
+  color:var(--gold);
+  font-size:22px;
+  margin:0 10px;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.footer a:hover{
+  color:#fff;
 }
